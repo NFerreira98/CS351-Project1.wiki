@@ -1,5 +1,8 @@
-# Templates and other code
-[Product Page Template](https://startbootstrap.com/template/shop-item)
+# Templates and Other Code
+
+
+## Templates Used
+One template that I used was the shop item e-commerce template from an online website with bootstrap templates[2]. This template provided an HTML file that organizes the product in its own section with relevant information, followed by a similar one that houses related products. The template did not come with 
 
 ## Citation:
 
