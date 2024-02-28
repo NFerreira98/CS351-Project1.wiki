@@ -1,9 +1,19 @@
-# Mobile Ready Demo Images
+## Responsiveness
+ This line is important for allowing the webpage to responsively change according to the user's device.
+![image](https://github.com/NFerreira98/CS351-Project1/assets/142639216/8e5caebd-ec46-4781-97d2-b11769d3cf1c)
 
 ## PC Image(Full Resolution)
  This image shows the full resolution where the entirety of the contents of the navbar fit on screen.
 <img width="1916" alt="HomePagePCResolution" src="https://github.com/NFerreira98/CS351-Project1/assets/142639216/9f56dc4b-270e-4945-b8fc-a1b5900984f8">
-## Homepage Mobile Screenshot
+
+## Navbar CSS 
+![Navbar1](https://github.com/NFerreira98/CS351-Project1/assets/142639216/d2862deb-65bd-4d40-b7ca-5d358f193655)
+
+![Navbar2](https://github.com/NFerreira98/CS351-Project1/assets/142639216/a007b2ce-9758-4af5-a03d-3ec4e86c03fd)
+
+## PC Image(Full Resolution)
+ This image shows the full resolution where the entirety of the contents of the navbar fit on screen.
+<img width="1916" alt="HomePagePCResolution" src="https://github.com/NFerreira98/CS351-Project1/assets/142639216/9f56dc4b-270e-4945-b8fc-a1b5900984f8">
 
 ## Mobile Phone Homepage Image
  This image shows the home screen on a mobile device where the navbar links don't fit on the page. The navbar makes use of the class navbar-expand to responsively change based on the device resolution. The class container-fluid allows the navbar to expand to the size of whichever device is being used. Also, the navbar-toggle class allows the navbar to be condensed into a hamburger icon which lets mobile users access it in a vertical format.
