@@ -19,7 +19,7 @@
 ## createAccount.html Validation
 <img width="1888" alt="CreateAccountValidation" src="https://github.com/NFerreira98/CS351-Project1/assets/142639216/a4a8bca2-9895-470f-bfd1-d99fea8c5d0a">
 
-##mensRedGi.html Validation
+## mensRedGi.html Validation
 <img width="1889" alt="MensRedGiValidation" src="https://github.com/NFerreira98/CS351-Project1/assets/142639216/4163aa2c-f9e5-4e87-80b2-deb1765b6d96">
 
 
